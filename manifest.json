@@ -1,0 +1,16 @@
+{
+  "name": "KTMT Quiz — 699 Câu Trắc Nghiệm & Ôn Tập",
+  "short_name": "KTMT Quiz",
+  "description": "Ngân hàng 699 câu hỏi trắc nghiệm Kiến trúc Máy tính kèm 33 sơ đồ gốc và tài liệu ôn tập.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='24' font-weight='bold'%3EKT%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
